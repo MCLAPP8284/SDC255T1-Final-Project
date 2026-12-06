@@ -3,37 +3,26 @@
 #include <iomanip>
 using namespace std;
 
-double calculateIncome()
+void firstCalculation(int income1, int income2)
 {
-    double income;
-    double totalIncome = 0;
+    int totalIncome = income1 + income2;
 
-    cout << "\nEnter income amounts for the month (enter 0 when finished):\n";
-
-    do
-{
-    cout << "Income amount: $";
-    cin >> income;
-
-    if (income < 0)
-    {
-        cout << "Income cannot be negative.\n";
-    }
-    else
-    {
-        totalIncome += income;
-    }
-
-} while (income != 0);
-
-    return totalIncome;
+    cout << fixed << setprecision(2);
+    cout << "\nTotal Income: $" << totalIncome << endl;
 }
 
 int main()
 {
-    double totalIncome = calculateIncome();
-    cout << fixed << setprecision(2);
-    cout << "\nTotal Monthly Income: $" << totalIncome << endl;
+    int income1;
+    int income2;
+
+    cout << "Enter first income amount: $";
+    cin >> income1;
+
+    cout << "Enter second income amount: $";
+    cin >> income2;
+
+    firstCalculation(income1, income2);
 
     return 0;
 }
