@@ -3,18 +3,21 @@
 #include <iomanip>
 using namespace std;
 
-void firstCalculation(int income1, int income2)
+//Per AC- use void function w/ 2 inputs
+//use double so we can set to 2 decimal places
+void firstCalculation(double income1, double income2)
 {
-    int totalIncome = income1 + income2;
+    double totalIncome = income1 + income2; //must perform math computation
 
     cout << fixed << setprecision(2);
+    //calculation must display to the console
     cout << "\nTotal Income: $" << totalIncome << endl;
 }
 
 int main()
 {
-    int income1;
-    int income2;
+    double income1;
+    double income2;
 
     cout << "Enter first income amount: $";
     cin >> income1;
