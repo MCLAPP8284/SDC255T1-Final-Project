@@ -1,6 +1,7 @@
 // Calculation 2 - Calculate Remaining Balance
 #include <iostream>
 #include <iomanip>
+#include "SDC255T1_Calc2.h"
 using namespace std;
 
 //Per AC- use void function with 2 inputs

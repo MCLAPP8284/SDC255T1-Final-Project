@@ -1,6 +1,7 @@
 //Calculation 1 - add income
 #include <iostream>
 #include <iomanip>
+#include "SDC255T1_Calc1.h"
 using namespace std;
 
 //Per AC- use void function w/ 2 inputs
